@@ -158,6 +158,7 @@ All changes create audit notes with user and timestamp.
 
 **Filters:**
 - `wicket/finance/debug_enabled` - Enable debug logging
+- `wicket/finance/meta_aliases` - Map legacy meta keys to canonical finance keys; matching product writes are redirected at the metadata layer
 
 **Constants:**
 - `WICKET_FINANCE_DEBUG` - Force debug logging on
@@ -285,3 +286,7 @@ GPL v2 or later
 - Dynamic membership date population
 - Customer-facing display with configurable visibility
 - CSV export integration
+
+## Documentation
+
+End-user guides live in the [docs](docs/) folder. Start with [Set Up GL Code Mapping for Products](docs/set-gl-code.md).
