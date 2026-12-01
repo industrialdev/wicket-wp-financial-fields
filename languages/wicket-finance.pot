@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Wicket Financial Fields 1.0.16\n"
+"Project-Id-Version: Wicket Financial Fields 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wicket.io\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-29T20:11:47+00:00\n"
+"POT-Creation-Date: 2026-12-01T21:20:09+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wicket-finance\n"
@@ -135,6 +135,13 @@ msgid "Deferred revenue required"
 msgstr ""
 
 msgid "Select if this product will use a deferred revenue schedule in your financial management system."
+msgstr ""
+
+msgctxt "label"
+msgid "Deferred GL"
+msgstr ""
+
+msgid "Deferred GL mapping from your financial management system."
 msgstr ""
 
 msgctxt "label"

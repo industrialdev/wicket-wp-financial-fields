@@ -137,7 +137,7 @@ class FinanceMeta
 
         woocommerce_wp_text_input([
             'id' => '_wicket_finance_gl_deferred',
-            'label' => __('Deferred GL', 'wicket-finance'),
+            'label' => _x('Deferred GL', 'label', 'wicket-finance'),
             'desc_tip' => true,
             'description' => __('Deferred GL mapping from your financial management system.', 'wicket-finance'),
             'type' => 'text',
