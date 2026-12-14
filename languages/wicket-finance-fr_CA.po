@@ -18,7 +18,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 msgid "Wicket Financial Fields"
-msgstr "Champs financiers Wicket"
+msgstr "Wicket Financial Fields"
 
 #. Plugin URI of the plugin
 msgid "https://github.com/wicket/wicket-wp-financial-fields"
@@ -262,15 +262,15 @@ msgstr "Écrire les dates de report dynamiques lorsque l'état de la commande pa
 #. translators: %s: Comma-separated list of required plugins
 #, php-format
 msgid "<strong>Wicket Financial Fields</strong> requires the following plugins to be installed and activated: %s"
-msgstr "<strong>Champs financiers Wicket</strong> nécessite l'installation et l'activation des extensions suivantes : %s"
+msgstr "<strong>L'extension Wicket Financial Fields</strong> nécessite l'installation et l'activation des extensions suivantes : %s"
 
 #. translators: %s: required plugin name.
 #, php-format
 msgid "Wicket Financial Fields requires %s to be installed and activated."
-msgstr "Champs financiers Wicket nécessite l'installation et l'activation de %s."
+msgstr "L'extension Wicket Financial Fields nécessite l'installation et l'activation de %s."
 
 msgid "Wicket Financial Fields requires PHP 8.3 or higher. Please upgrade your PHP version."
-msgstr "Champs financiers Wicket nécessite PHP 8.3 ou une version ultérieure. Veuillez mettre à jour votre version de PHP."
+msgstr "L'extension Wicket Financial Fields nécessite PHP 8.3 ou une version ultérieure. Veuillez mettre à jour votre version de PHP."
 
 msgctxt "label"
 msgid "Plugin Activation Error"
