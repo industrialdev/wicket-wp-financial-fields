@@ -26,7 +26,7 @@ msgstr "https://github.com/wicket/wicket-wp-financial-fields"
 
 #. Description of the plugin
 msgid "Finance mapping and deferred revenue system for WooCommerce orders. Provides GL code mapping, revenue deferral dates, and dynamic membership term date population."
-msgstr "Système de correspondance financière et de produits reportés pour les commandes WooCommerce. Offre la correspondance des codes de grand livre, les dates de report des produits et le calcul dynamique des dates de période d'adhésion."
+msgstr "Système de correspondance financière et de revenus reportés pour les commandes WooCommerce. Offre la correspondance des codes de grand livre, les dates de report des revenus et le calcul dynamique des dates de période d'adhésion."
 
 #. Author of the plugin
 msgid "Wicket Inc."
@@ -134,17 +134,17 @@ msgstr "Correspondance avec le grand livre de votre système de gestion financi�
 
 msgctxt "label"
 msgid "Deferred GL"
-msgstr "Code de grand livre (produits reportés)"
+msgstr "Code de grand livre (revenus reportés)"
 
 msgid "Deferred GL mapping from your financial management system."
-msgstr "Correspondance avec le grand livre des produits reportés de votre système de gestion financière."
+msgstr "Correspondance avec le grand livre des revenus reportés de votre système de gestion financière."
 
 msgctxt "label"
 msgid "Deferred revenue required"
-msgstr "Produits reportés requis"
+msgstr "Revenus reportés requis"
 
 msgid "Select if this product will use a deferred revenue schedule in your financial management system."
-msgstr "Indiquez si ce produit utilisera un calendrier de produits reportés dans votre système de gestion financière."
+msgstr "Indiquez si ce produit utilisera un calendrier de revenus reportés dans votre système de gestion financière."
 
 msgctxt "label"
 msgid "Deferral Start Date"
@@ -183,7 +183,7 @@ msgid "Finance"
 msgstr "Finances"
 
 msgid "Revenue Deferral Dates — Feature Control"
-msgstr "Dates de report des produits : contrôle de la fonction"
+msgstr "Dates de report des revenus : contrôle de la fonction"
 
 msgid "Enable Finance Mapping System"
 msgstr "Activer le système de correspondance financière"
@@ -192,7 +192,7 @@ msgid "Enable the entire finance mapping and deferral dates system."
 msgstr "Active l'ensemble du système de correspondance financière et des dates de report."
 
 msgid "Revenue Deferral Dates — Customer Visibility"
-msgstr "Dates de report des produits : visibilité pour les clients"
+msgstr "Dates de report des revenus : visibilité pour les clients"
 
 msgid "Product Categories for Customer Display"
 msgstr "Catégories de produits affichées aux clients"
@@ -236,7 +236,7 @@ msgid "Display deferral dates in PDF invoices (supported invoice plugin required
 msgstr "Afficher les dates de report dans les factures PDF (extension de facturation compatible requise)."
 
 msgid "Revenue Deferral Dates — Dynamic Deferral Dates Trigger"
-msgstr "Dates de report des produits : déclencheur des dates de report dynamiques"
+msgstr "Dates de report des revenus : déclencheur des dates de report dynamiques"
 
 msgid "Determines the WooCommerce order status that triggers dynamic deferral dates to be written. Regardless of this setting, dates will always be written when the order reaches \"Processing\" status."
 msgstr "Détermine l'état de commande WooCommerce qui déclenche l'écriture des dates de report dynamiques. Peu importe ce paramètre, les dates sont toujours écrites lorsque la commande passe à l'état « En cours »."
